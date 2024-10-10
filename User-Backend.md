@@ -7,7 +7,13 @@ The API is a Java Spring Boot application. Maven is being used as a build tool d
 
 > Java 21 is used since it is a LTS release 
 ## Installation
+These steps require you to already have your database setup, if you haven´t done this yet, go do that first.
+
 Since the API is a Java project, you'll first want to make sure you have Java installed, more specifically, Java 21. You can check which version you have with the ``java -version`` command. 
+
+Now go ahead and navigate to the DocumentAPI directory. From here you should be able to navigate to ``src > main > resources`` where you should see a ``application.properties.example``. Create a file called ``application.properties``, copy over the data from the example file and then fill in all the fields with your information.
+
+Now that you have all the files setup you should be able to build and run the project. Navigate back to the DocumentAPI directory and run the command ``mvn install``. After this is done you should be able to start it up using the ``mvn spring-boot:run`` command.
 
 ## Security
 
