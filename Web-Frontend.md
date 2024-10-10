@@ -20,6 +20,7 @@ After this you should be correctly setup, you can choose to run the project loca
 
 ## Dependencies
 This project relies on several libraries installed via npm:
+
 * heroicons
 * vueuse
 * axios
@@ -30,4 +31,5 @@ This project relies on several libraries installed via npm:
 * vue3-popper
 * tailwind
 * vite
+
 A huge thank you to anyone who has worked on one of these projects/libraries/plugins.
