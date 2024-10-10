@@ -1,7 +1,7 @@
 The user backend is split into two major parts. The API and the database.
 
 # API
-The API follows the RESTful API architecture. The main responsibility for this API is authentication and authorization. 
+The backend has a RESTful API that the frontend can interface with. The main responsibility for this API is authentication and authorization. 
 ## Installation
 
 ## Security
