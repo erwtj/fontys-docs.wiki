@@ -6,11 +6,11 @@ Fontys docs is a collaborative Markdown editor that can be used from (almost) an
 Fontys docs consists of multiple different components working together to create the website that you can use.
 Each of these components has additional documentation on the wiki that can be viewed. 
 
-* Web Frontend
-* User Backend
+* [Web Frontend](https://github.com/ikno-the-box-guy/fontys-docs/wiki/Web-Frontend)
+* [User Backend](https://github.com/ikno-the-box-guy/fontys-docs/wiki/User-Backend)
   * User API
   * User Database
-* Document Backend
+* [Document Backend](https://github.com/ikno-the-box-guy/fontys-docs/wiki/Document-Backend)
   * Document API
   * Document Database
 * Collaboration Websocket
