@@ -1,4 +1,4 @@
-# What is fontys docs?
+# What is Fontys Docs?
 Fontys docs is a collaborative Markdown editor that can be used from (almost) any web browser. It makes sharing documents and working together simple yet flexible.  
 
 
