@@ -12,11 +12,14 @@ The API is a Java Spring Boot application. Maven is being used as a build tool d
 
 Since the API is a Java project, you'll first want to make sure you have Java installed, more specifically, Java 21. You can check which version you have with the ``java -version`` command. 
 
-Now go ahead and navigate to the DocumentAPI directory. From here you should be able to navigate to ``src > main > resources`` where you should see a ``application.properties.example``. Create a file called ``application.properties``, copy over the data from the example file and then fill in all the fields with your information.
+Now go ahead and navigate to the UserAPI directory. From here you should be able to navigate to ``src > main > resources`` where you should see a ``application.properties.example``. Create a file called ``application.properties``, copy over the data from the example file and then fill in all the fields with your information.
 
-Now that you have all the files setup you should be able to build and run the project. Navigate back to the DocumentAPI directory and run the command ``mvn install``. After this is done you should be able to start it up using the ``mvn spring-boot:run`` command.
+Now that you have all the files setup you should be able to build and run the project. Navigate back to the UserAPI directory and run the command ``mvn install``. After this is done you should be able to start it up using the ``mvn spring-boot:run`` command.
 
 ## Security
+As said before, the user API is mainly responsible authentication and authorization. This is done using the power of JWT Tokens. These tokens allow for the API to authenticate a user without needing to store anything itself, all the information is carried within the token itself. This is useful because the end user should be authorized on both the user API and the document API without needing to log in twice. Additionally, the document API doesn't have to communicate with the user API to get data like their root directory id, it is already stored in the token itself.   
+
+> Side note: Why do we call them JWT Tokens if the 'T' already stands for token? Same case for ATM Machine or Chai Tea.
 
 # Database
 The backend uses a MySQL database to keep track of user data. It only stores essential data needed for the user.
