@@ -30,3 +30,4 @@ This project relies on several libraries installed via npm:
 * vue3-popper
 * tailwind
 * vite
+A huge thank you to anyone who has worked on one of these projects/libraries/plugins.
