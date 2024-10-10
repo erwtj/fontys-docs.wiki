@@ -19,7 +19,7 @@ Now that you have all the files setup you should be able to build and run the pr
 ## Security
 As said before, the user API is mainly responsible authentication and authorization. This is done using the power of JWT Tokens. These tokens allow for the API to authenticate a user without needing to store anything itself, all the information is carried within the token itself. This is useful because the end user should be authorized on both the user API and the document API without needing to log in twice. Additionally, the document API doesn't have to communicate with the user API to get data like their root directory id, it is already stored in the token itself.   
 
-> Side note: Why do we call them JWT Tokens if the 'T' already stands for token? Same case for ATM Machine or Chai Tea.
+> Side note: Why call them JWT Tokens if the 'T' already stands for token? Same case for ATM Machine or Chai Tea.
 
 # Database
 The backend uses a MySQL database to keep track of user data. It only stores essential data needed for the user.
