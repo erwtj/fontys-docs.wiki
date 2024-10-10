@@ -1,9 +1,9 @@
 The frontend of this application is a Vue Single Page Web Application that interfaces with the different parts of the backend.
 
-## General Information
+# General Information
 The frontend is a Vue project made with Vite. Vite helps with developement enabling hot reloading, faster build times and scraps the need for bundlers during development. The code itself is primarily written in TypeScript since it is easier to maintain once the codebase begins expands. NPM is used to install dependencies and run scripts.     
 
-## Setup
+# Setup
 To install and execute the project you need to [clone the repo](https://github.com/ikno-the-box-guy/fontys-docs/wiki/The-Repository#cloning-the-repository) first. After cloning you´d want to navigate to the docs-page directory. Start by installing the dependencies using the ``npm install`` command. There should now be a node_modules directory. 
 
 Now that you have your dependencies installed you can almost run the project for the first time. But before you do you need to have a ``.env`` file. You can create a basic environment file or create one for development and production specifically. No matter which way you do it, you need the following fields in your environment file:
@@ -15,9 +15,9 @@ Replace the placeholder values after the equal signs with your actual informatio
 
 After this you should be correctly setup, you can choose to run the project locally by executing the command ``npm run dev`` or you can choose to build it with ``npm build``. 
 
-## Design Choices
+# Design Choices
 
-## Dependencies
+# Dependencies
 This project relies on several libraries installed via npm:
 
 * heroicons
