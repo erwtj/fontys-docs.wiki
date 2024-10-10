@@ -13,4 +13,4 @@ Each of these components has additional documentation on the wiki that can be vi
 * [Document Backend](https://github.com/ikno-the-box-guy/fontys-docs/wiki/Document-Backend)
   * [Document API](https://github.com/ikno-the-box-guy/fontys-docs/wiki/Document-Backend#api)
   * [Document Database](https://github.com/ikno-the-box-guy/fontys-docs/wiki/Document-Backend#database)
-* Collaboration Websocket
+* [Collaboration Websocket](https://github.com/ikno-the-box-guy/fontys-docs/wiki/Collaboration-Websocket)
