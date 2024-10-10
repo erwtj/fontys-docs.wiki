@@ -1,4 +1,3 @@
-# Web Frontend
 The frontend of this application is a Vue Single Page Web Application that interfaces with the different parts of the backend.
 
 ## General Information
