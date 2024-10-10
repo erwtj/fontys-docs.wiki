@@ -1,7 +1,7 @@
 General information about the repository.
 
-## Repository layout
+# Repository layout
 
-## Cloning the repository
+# Cloning the repository
 
-## CI/CD
+# CI/CD
