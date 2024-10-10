@@ -19,3 +19,14 @@ After this you should be correctly setup, you can choose to run the project loca
 ## Design Choices
 
 ## Dependencies
+This project relies on several libraries installed via npm:
+* heroicons
+* vueuse
+* axios
+* dotenv
+* vue
+* vue-final-modal
+* vue-router
+* vue3-popper
+* tailwind
+* vite
