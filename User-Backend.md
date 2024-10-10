@@ -7,7 +7,8 @@ The API is a Java Spring Boot application. Maven is being used as a build tool d
 
 > Java 21 is used since it is a LTS release 
 ## Installation
-These steps require you to already have your database setup, if you haven´t done this yet, go do that first.
+> [!IMPORTANT] 
+> These steps require you to already have your database set up, if you haven´t done this yet, go do that first.
 
 Since the API is a Java project, you'll first want to make sure you have Java installed, more specifically, Java 21. You can check which version you have with the ``java -version`` command. 
 
