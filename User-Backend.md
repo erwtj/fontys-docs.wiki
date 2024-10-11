@@ -9,7 +9,7 @@ The user API is a Java Spring Boot application that can be built with Maven. Mav
 
 The API follows a controller - service - repository pattern to keep the code clean and organized. Database queries / methods can be found in the repository package, logic classes can be found in the services package and API mappings can be found in the controller package. 
 
-This pattern was chosen over the Spring advised 'per entity' pattern, where each entity (e.g. user, document, directory) get eats each own package. The reason for this is due to the small size of the API, it will only contain one entity but maybe two or three services. Splitting the packages by entity works great but breaks down quickly once you have a config class or middleware class that doesn´t fall within a specific entity. Both techniques are fine, this one just seemed more fitting.  
+This pattern was chosen over the Spring advised 'per entity' pattern, where each entity (e.g. user, document, directory) gets each own package. The reason for this is due to the small size of the API, it will only contain one entity but maybe two or three services. Splitting the packages by entity works great but breaks down quickly once you have a config class or middleware class that doesn´t fall within a specific entity. Where do you put it then? You´d end up with a weird mix of both patterns if you create a middleware or config package. Both techniques are fine, this one just seems more fitting.  
 
 ## Installation
 > [!IMPORTANT] 
