@@ -1,16 +1,16 @@
 The user backend is split into two major parts. The API and the database.
 
 # API
-The backend has a RESTful API that the frontend can interface with. The main responsibility for this API is authentication and authorization. 
+The user backend contains a RESTful API that the frontend can interface with. The main responsibility for this API is authentication and authorization. 
 ## Structure
-The API is a Java Spring Boot application. Maven is being used as a build tool due to its simplicity, all the dependencies are tracked in the ``pom.xml`` file and can be installed by running ``mvn install``.
+The user API is a Java Spring Boot application that can be built with Maven. Maven is being used as a build tool due to its simplicity, all the dependencies are tracked in the ``pom.xml`` file and can be installed by running ``mvn install``.
 
-> Java 21 is used since it is a LTS release 
+> Java 21 is used as SDK since it is a LTS release 
 ## Installation
 > [!IMPORTANT] 
 > These steps require you to already have your database installed, if you haven´t done this yet, go do that first.
 
-Since the API is a Java project, you'll first want to make sure you have Java installed, more specifically, Java 21. You can check which version you have with the ``java -version`` command. 
+Since the API is a Java project, you'll first want to make sure you have Java installed, more specifically, Java 21. You can check which version you have installed with the ``java -version`` command. 
 
 Now go ahead and navigate to the UserAPI directory. From here you should be able to navigate to ``src > main > resources`` where you should see a ``application.properties.example``. Create a file called ``application.properties``, copy over the data from the example file and then fill in all the fields with your information.
 
