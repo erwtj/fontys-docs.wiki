@@ -22,5 +22,6 @@ As said before, the user API is mainly responsible authentication and authorizat
 > Side note: Why call them JWT Tokens if the 'T' already stands for token? Same case for ATM Machine or Chai Tea.
 
 # Database
-The backend uses a MySQL database to keep track of user data. It only stores essential data needed for the user.
-## Installation
+The backend uses a MySQL (8.0.x) database to keep track of user data. It only stores essential data needed for the user like their log information and username. 
+
+After installing the MySQL server you can use the [setup script](../../blob/main/UserAPI/db-setup.sql) in the repository to set up the needed tables.
