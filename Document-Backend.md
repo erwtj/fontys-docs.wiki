@@ -31,7 +31,7 @@ Whenever a request to a protected endpoint gets made, the JWT filter will try an
 # Database
 The backend uses a MySQL (8.0.x) database to keep track of user data. It stores the user files and directories. 
 
-After installing the MySQL server you can use the [setup script](../../blob/main/DocumentAPI/db-setup.sql) in the repository to set up the needed tables.
+After installing the MySQL server you can use the [setup script](https://github.com/ikno-the-box-guy/fontys-docs/blob/main/DocumentAPI/db-setup.sql) in the repository to set up the needed tables.
 
 ## Separation?
 You might be wondering why the document database is separated from the user database. This is due to two reasons:
