@@ -26,7 +26,11 @@ As said before, the user API is mainly responsible authentication and authorizat
 
 > Side note: Why call them JWT Tokens if the 'T' already stands for token? Same case for ATM Machine or Chai Tea.
 
+When a user makes a request to the ``/auth/login`` endpoint with the correct credentials, they receive a unique token in response. The token itself gets put it into a secure http-only cookie to prevent xss attacks. The basic user information such as the username and email are sent as the json response body. 
+
+![Token Generation](https://github.com/ikno-the-box-guy/fontys-docs/wiki/img/JWT-Generation.png)
+
 # Database
 The backend uses a MySQL (8.0.x) database to keep track of user data. It only stores essential data needed for the user like their log information and username. 
 
-After installing the MySQL server you can use the [setup script](../../blob/main/UserAPI/db-setup.sql) in the repository to set up the needed tables.
+After installing the MySQL server you can use the [setup script](https://github.com/ikno-the-box-guy/fontys-docs/blob/main/UserAPI/db-setup.sql) in the repository to set up the needed tables.

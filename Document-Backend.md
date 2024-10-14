@@ -22,12 +22,16 @@ Since the API is a Java project, you'll first want to make sure you have Java in
 Now that you have all the files setup you should be able to build and run the project. Navigate back to the DocumentAPI directory and run the command ``mvn install``. After this is done you should be able to start it up using the ``mvn spring-boot:run`` command.
 
 ## Security
-The document API uses the tokens handed out by the user API, it never issues them. This does require you to synchronize the secret key between the two API configs. 
+The document API uses the tokens handed out by the user API, it never issues them. This does require the secret key to be the same in the two API configs. 
+
+Whenever a request to a protected endpoint gets made, the JWT filter will try and validate the token and read the information from it.   
+
+![Token Filter](https://github.com/ikno-the-box-guy/fontys-docs/wiki/img/JWT-Filter.png)
 
 # Database
 The backend uses a MySQL (8.0.x) database to keep track of user data. It stores the user files and directories. 
 
-After installing the MySQL server you can use the [setup script](../../blob/main/DocumentAPI/db-setup.sql) in the repository to set up the needed tables.
+After installing the MySQL server you can use the [setup script](https://github.com/ikno-the-box-guy/fontys-docs/blob/main/DocumentAPI/db-setup.sql) in the repository to set up the needed tables.
 
 ## Separation?
 You might be wondering why the document database is separated from the user database. This is due to two reasons:
