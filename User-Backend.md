@@ -33,4 +33,6 @@ When a user makes a request to the ``/auth/login`` endpoint with the correct cre
 # Database
 The backend uses a MySQL (8.0.x) database to keep track of user data. It only stores essential data needed for the user like their log information and username. 
 
-After installing the MySQL server you can use the [setup script](https://github.com/ikno-the-box-guy/fontys-docs/blob/main/UserAPI/db-setup.sql) in the repository to set up the needed tables.
+After installing the MySQL server you can use the [setup script](https://github.com/ikno-the-box-guy/fontys-docs/blob/main/UserAPI/db-setup.sql) in the repository to set up the needed tables. This scripts installs the green part of the database diagram.
+
+![DB Diagram](https://github.com/ikno-the-box-guy/fontys-docs/wiki/img/DB-Diagram.png)
