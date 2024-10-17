@@ -11,4 +11,9 @@ To install/setup anything from this repository you'll have to first download/clo
 git clone https://github.com/ikno-the-box-guy/fontys-docs
 ```
 
+# Branching
+There are only two branches in the entire repository: `dev` and `main`.
+All features are made on the dev branch, tested and then merged into main with a pull request. On main the CI/CD pipeline will trigger for testing and deployment. A 'per feature branch' approach was not used since it seems like overkill for such a small project. 
+
 # CI/CD
+GitHub Actions is used to first lint, build and test the project before then turning it into a Docker image and pushing it to Docker Hub.
