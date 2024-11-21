@@ -2,7 +2,10 @@ In order for two clients to be able to edit a document at the same time, websock
 
 # Communication process
 Sockets communicate by sending and receiving data with multiple connected clients. Whenever a client connects, it adds this client to a room based on which document they're connecting from. This allows the socket server to send any changes a client makes to all other connected clients. 
+
 ![Socket Diagram](https://github.com/ikno-the-box-guy/fontys-docs/wiki/img/Socket.png)
+
+When a client disconnects, be it expected or unexpected, they are automatically removed from the room. 
 
 # Asynchronous (de)serialization
 The **async repo** serves as the intermediary between the application and the [document database](https://github.com/ikno-the-box-guy/fontys-docs/wiki/Document-Backend#database), handling the reading and writing of document contents.
