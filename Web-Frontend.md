@@ -16,6 +16,18 @@ Replace the placeholder values after the equal signs with your actual informatio
 After this you should be correctly setup, you can choose to run the project locally by executing the command ``npm run dev`` or you can choose to build it with ``npm build``. 
 
 # Design Choices
+## Fontys Styling
+## Responsiveness 
+## Clear UI
+## User Feedback
+In order to make my application more user friendly, I asked some people to give me feedback. Some of these following points came to light: 
+
+- Back arrow on edit page
+- Label preview area on edit page
+- Submit file and doc name with enter
+- Automatically put cursor in text field of edit page
+- Show full directory tree
+- Show more clearly that left side is directories and right is documents, maybe with icons
 
 # Dependencies
 This project relies on several libraries installed via npm:
