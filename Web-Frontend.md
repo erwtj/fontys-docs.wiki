@@ -21,7 +21,7 @@ Because this website was made at Fontys, the decision was made to follow the Fon
 
 ![Example of the file explorer page](https://github.com/ikno-the-box-guy/fontys-docs/wiki/img/Explorer.png)
 ## Responsiveness 
-![Example of explorer page on mobile](https://github.com/ikno-the-box-guy/fontys-docs/wiki/img/Mobile.png)
+![Example of explorer page on mobile](https://github.com/ikno-the-box-guy/fontys-docs/wiki/img/mobile.png)
 ## Clear UI
 ## User Feedback
 In order to make my application more user friendly, I asked some people to give me feedback. Some of these following points came to light: 
