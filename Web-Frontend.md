@@ -20,20 +20,25 @@ After this you should be correctly setup, you can choose to run the project loca
 Because this website was made at Fontys, the decision was made to follow the Fontys styling guidelines. This means using the Fontys colors, logo and typography guidelines. These guidelines can be found on Fontys' [very own website](https://www.fontys.nl/Fontys-Huisstijl-Positionering-en-profilering-1/Downloads-1.htm).
 
 ![Example of the file explorer page](https://github.com/ikno-the-box-guy/fontys-docs/wiki/img/Explorer.png)
+
+> An example of the file explorer page, as seen on desktop
 ## Responsiveness 
-![Example of explorer page on mobile](https://github.com/ikno-the-box-guy/fontys-docs/wiki/img/mobile.png)
+To the right you can see an example of what the file explorer page looks like on mobile.
+<img align="right" alt="Example of explorer page on mobile" src="https://github.com/ikno-the-box-guy/fontys-docs/wiki/img/mobile.png" width="256">
 ## Clear UI
 ## User Feedback
-In order to make my application more user friendly, I asked some people to give me feedback. Some of these following points came to light: 
+User feedback plays an important part in developing a user friendly application. For this reason several people have been asked to give feedback on the current UI. These following points came to light: 
 
-- Back arrow on edit page
-- Label preview area on edit page
-- Submit file and doc name with enter
-- Automatically put cursor in text field of edit page
-- Show full directory tree
-- Show more clearly that left side is directories and right is documents, maybe with icons
+- [x] Back arrow on edit page
+- [x] Label preview area on edit page
+- [x] Submit file and doc name with enter
+- [x] Automatically put cursor in text field of edit page
+- [x] Show full directory tree
+- [x] Show more clearly that left side is directories and right is documents, maybe with icons
 
-These issues have been addressed in commit [#8f1b358](https://github.com/ikno-the-box-guy/fontys-docs/commit/8f1b35892f91aabd2c595d13edff6b2eae6c520a)
+There are mainly problems regarding navigation and interaction. That's why it's so important to ask for feedback from someone who is totally unfamiliar with the program; if they can navigate it properly without having to explain much, then it's a useable program. 
+
+These issues have since been addressed in commit [#8f1b358](https://github.com/ikno-the-box-guy/fontys-docs/commit/8f1b35892f91aabd2c595d13edff6b2eae6c520a)
 
 # Dependencies
 This project relies on several libraries installed via npm:
