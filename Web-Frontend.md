@@ -17,6 +17,7 @@ After this you should be correctly setup, you can choose to run the project loca
 
 # Design Choices
 ## Fontys Styling
+Because this website was made at Fontys, the decision was made to follow the Fontys styling guidelines. This means using the Fontys colors, logo and typography guidelines. These guidelines can be found on Fontys' [very own website](https://www.fontys.nl/Fontys-Huisstijl-Positionering-en-profilering-1/Downloads-1.htm).
 ## Responsiveness 
 ## Clear UI
 ## User Feedback
@@ -28,6 +29,8 @@ In order to make my application more user friendly, I asked some people to give 
 - Automatically put cursor in text field of edit page
 - Show full directory tree
 - Show more clearly that left side is directories and right is documents, maybe with icons
+
+These issues have been addressed in commit [#8f1b358](https://github.com/ikno-the-box-guy/fontys-docs/commit/8f1b35892f91aabd2c595d13edff6b2eae6c520a)
 
 # Dependencies
 This project relies on several libraries installed via npm:
