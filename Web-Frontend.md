@@ -23,6 +23,8 @@ Because this website was made at Fontys, the decision was made to follow the Fon
 
 > An example of the file explorer page, as seen on desktop
 ## Responsiveness 
+<img align="right" alt="Example of explorer page on mobile" src="https://github.com/ikno-the-box-guy/fontys-docs/wiki/img/mobile.png" width="256">
+
 To the right you can see an example of what the file explorer page looks like on mobile.
 Having the page be responsive is awfully important. If the page cant be used on mobile, people cant quickly check their notes on their phone, or make small edits on the go. 
 
@@ -46,8 +48,6 @@ These divs default to being layed out vertically. They take up the full width an
 ```html
 <li class="hidden sm:block mr-8">
 ``` 
-
-<img align="right" alt="Example of explorer page on mobile" src="https://github.com/ikno-the-box-guy/fontys-docs/wiki/img/mobile.png" width="256">
 
 ## Clear UI
 ## User Feedback
