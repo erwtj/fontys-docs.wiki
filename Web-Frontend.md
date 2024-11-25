@@ -41,7 +41,7 @@ Now that we know what good responsivity is, how do we actually implement it? Tai
 </div>
 ```
 
-These divs default to being layed out vertically. They take up the full width and are in a parent ``flex-col``. But when the device has a medium or larger width, then it turns into a ``flex-row`` and the divs take up half the width. This makes it so on any device, medium or larger, the divs are layed out horizontally. Using size prefixes (e.g. sm, md, lg, etc.) allows you to apply any conditional styling you want, like hiding elements on small devices:
+These divs default to being layed out vertically. They take up the full width and are in a parent ``flex-col``. But when the device has a medium or larger width, then it turns into a ``flex-row`` and the divs take up half the width. This makes it so on any device medium or larger, the divs are layed out horizontally. Using size prefixes (e.g. sm, md, lg, etc.) allows you to apply any conditional styling you want, like hiding elements on small devices:
 
 ```html
 <li class="hidden sm:block mr-8">
