@@ -24,7 +24,31 @@ Because this website was made at Fontys, the decision was made to follow the Fon
 > An example of the file explorer page, as seen on desktop
 ## Responsiveness 
 To the right you can see an example of what the file explorer page looks like on mobile.
+Having the page be responsive is awfully important. If the page cant be used on mobile, people cant quickly check their notes on their phone, or make small edits on the go. 
+
+The website dynamically moves, removes and scales elements based on the browser size. This way everything stays readable and less cluttered on mobile. The logo in the navbar, the padding on the sides and the directory/document lists are aligned vertical for example. On desktop you´d usually want to follow a horizontal flow/layout while on mobile its mostly vertical. You also need to make sure buttons and fields are large enough on mobile, since touchscreen is mostly used on smaller devices.
+
+Now that we know what good responsivity is, how do we actually implement it? Tailwind is used as a css framework. This allows for quick styling using classes, but is also great for size dependent styling. Take this snippet of the explorer page for example:
+
+```html
+<div class="flex flex-col md:flex-row w-full space-y-4 md:space-x-4 md:space-y-0">
+    <div class="flex-col w-full md:w-1/2 rounded-lg border-2 p-4">
+        ...
+    </div>
+    <div class="flex-col w-full md:w-1/2 rounded-lg border-2 p-4">
+        ...
+    </div>
+</div>
+```
+
+These divs default to being layed out vertically. They take up the full width and are in a parent ``flex-col``. But when the device has a medium or larger width, then it turns into a ``flex-row`` and the divs take up half the width. This makes it so on any device, medium or larger, the divs are layed out horizontally. Using size prefixes (e.g. sm, md, lg, etc.) allows you to apply any conditional styling you want, like hiding elements on small devices:
+
+```html
+<li class="hidden sm:block mr-8">
+``` 
+
 <img align="right" alt="Example of explorer page on mobile" src="https://github.com/ikno-the-box-guy/fontys-docs/wiki/img/mobile.png" width="256">
+
 ## Clear UI
 ## User Feedback
 User feedback plays an important part in developing a user friendly application. For this reason several people have been asked to give feedback on the current UI. These following points came to light: 
