@@ -26,7 +26,7 @@ Because this website was made at Fontys, the decision was made to follow the Fon
 To the right you can see an example of what the file explorer page looks like on mobile.
 Having the page be responsive is awfully important. If the page cant be used on mobile, people cant quickly check their notes on their phone, or make small edits on the go. 
 
-The website dynamically moves, removes and scales elements based on the browser size. This way everything stays readable and less cluttered on mobile. The logo in the navbar, the padding on the sides and the directory/document lists are aligned vertical for example. On desktop you´d usually want to follow a horizontal flow/layout while on mobile its mostly vertical. You also need to make sure buttons and fields are large enough on mobile, since touchscreen is mostly used on smaller devices.
+The website dynamically moves, removes and scales elements based on the browser size. This way everything stays readable and less cluttered on mobile. The logo in the navbar, the padding on the side and the directory/document list all look different on mobile. On desktop you´d usually want to follow a horizontal flow/layout while on mobile you´ll want vertical.
 
 Now that we know what good responsivity is, how do we actually implement it? Tailwind is used as a css framework. This allows for quick styling using classes, but is also great for size dependent styling. Take this snippet of the explorer page for example:
 
