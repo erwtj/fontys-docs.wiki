@@ -49,7 +49,6 @@ These divs default to being layed out vertically. They take up the full width an
 <li class="hidden sm:block mr-8">
 ``` 
 
-## Clear UI
 ## User Feedback
 User feedback plays an important part in developing a user friendly application. For this reason several people have been asked to give feedback on the current UI. These following points came to light: 
 
