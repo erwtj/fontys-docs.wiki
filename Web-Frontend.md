@@ -28,7 +28,7 @@ Having the page be responsive is awfully important. If the page cant be used on 
 
 The website dynamically moves, removes and scales elements based on the browser size. This way everything stays readable and less cluttered on mobile. The logo in the navbar, the padding on the side and the directory/document list all look different on mobile. On desktop you´d usually want to follow a horizontal flow/layout while on mobile you´ll want vertical.
 
-Now that we know what good responsivity is, how do we actually implement it? Tailwind is used as a css framework. This allows for quick styling using classes, but is also great for size dependent styling. Take this snippet of the explorer page for example:
+Now that we know what good responsivity is, how do we actually implement it? Tailwind is used as a css framework. It allows for quick styling using classes, including size dependent styling. Take this snippet of the explorer page for example:
 
 ```html
 <div class="flex flex-col md:flex-row w-full space-y-4 md:space-x-4 md:space-y-0">
